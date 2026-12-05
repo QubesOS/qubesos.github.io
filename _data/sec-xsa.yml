@@ -2241,3 +2241,12 @@
   date: 2026-11-26
   affected: yes
   qsb: 125-2026
+
+- xsa: 542
+  date: 2026-12-03
+  affected: no
+
+- xsa: 543
+  date: 2026-12-03
+  affected: yes
+  qsb: 126-2026

@@ -1,14 +1,17 @@
 #!/bin/bash
 
-# Canary text file location
-CANARY_LOC=${HOME}/repo/qubes/qubes-secpack/canaries
+# Canary directory
+CANARY_DIR=${HOME}/repo/qubes/qubes-secpack/canaries
+# Website directory
+WEB_DIR=${HOME}/repo/qubes/qubesos.github.io
 # Canary website data location
-CANARY_DATA=${HOME}/repo/qubes/qubesos.github.io/_data/sec-canary.yml
+CANARY_DATA=${WEB_DIR}/_data/sec-canary.yml
 # Secpack instructions location
-SECPACK=${HOME}/repo/qubes/qubesos.github.io/_includes/secpack-instructions.md
+SECPACK=${WEB_DIR}/_includes/secpack-instructions.md
 
-# Update the qubes-secpack repo
-cd $CANARY_LOC && git pl
+# Update repos
+cd $WEB_DIR && git pull --tags
+cd $CANARY_DIR && git pull --tags
 
 # Get user input
 read -p 'Canary number (e.g., 034): ' CANARY
@@ -20,12 +23,12 @@ read -p 'Git commit hash (e.g., ea3a31c4295b91e3f77ee39a15bcabbbd956678b): ' COM
 YEAR=`echo $POST_DATE | cut -c1-4`
 
 # Get the input canary and signatures files
-CANARY_FILE=${CANARY_LOC}/canary-${CANARY}-${YEAR}.txt
-SIG_MAREK=${CANARY_LOC}/canary-${CANARY}-${YEAR}.txt.sig.marmarek
-SIG_SIMON=${CANARY_LOC}/canary-${CANARY}-${YEAR}.txt.sig.simon
+CANARY_FILE=${CANARY_DIR}/canary-${CANARY}-${YEAR}.txt
+SIG_MAREK=${CANARY_DIR}/canary-${CANARY}-${YEAR}.txt.sig.marmarek
+SIG_SIMON=${CANARY_DIR}/canary-${CANARY}-${YEAR}.txt.sig.simon
 
 # Get the input canary file
-CANARY_FILE=${CANARY_LOC}/canary-${CANARY}-${YEAR}.txt
+CANARY_FILE=${CANARY_DIR}/canary-${CANARY}-${YEAR}.txt
 
 # Verify signatures
 printf 'Checking PGP signatures...\n'
@@ -42,7 +45,7 @@ printf -- "
 echo "Appended canary $CANARY to $CANARY_DATA"
 
 # Output post file
-POST=${HOME}/repo/qubes/qubesos.github.io/_posts/${POST_DATE}-canary-${CANARY}.md
+POST=${WEB_DIR}/_posts/${POST_DATE}-canary-${CANARY}.md
 
 # Generate the post
 printf -- "---

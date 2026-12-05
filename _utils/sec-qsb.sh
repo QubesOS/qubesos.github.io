@@ -1,16 +1,19 @@
 #!/bin/bash
 
-# QSB text file location
-QSB_LOC=${HOME}/repo/qubes/qubes-secpack/QSBs
+# QSB directory
+QSB_DIR=${HOME}/repo/qubes/qubes-secpack/QSBs
+# Website directory
+WEB_DIR=${HOME}/repo/qubes/qubesos.github.io
 # QSB website data location
-QSB_DATA=${HOME}/repo/qubes/qubesos.github.io/_data/sec-qsb.yml
+QSB_DATA=${WEB_DIR}/_data/sec-qsb.yml
 # XSA website data location
-XSA_DATA=${HOME}/repo/qubes/qubesos.github.io/_data/sec-xsa.yml
+XSA_DATA=${WEB_DIR}/_data/sec-xsa.yml
 # Secpack instructions location
-SECPACK=${HOME}/repo/qubes/qubesos.github.io/_includes/secpack-instructions.md
+SECPACK=${WEB_DIR}/_includes/secpack-instructions.md
 
-# Update the qubes-secpack repo
-cd $QSB_LOC && git pl
+# Update repos
+cd $WEB_DIR && git pull --tags
+cd $QSB_DIR && git pull --tags
 
 # Get user input
 read -p 'QSB number (e.g., 049): ' QSB
@@ -23,9 +26,9 @@ read -p 'Git commit hash (e.g., ea3a31c4295b91e3f77ee39a15bcabbbd956678b): ' COM
 YEAR=`echo $POST_DATE | cut -c1-4`
 
 # Get the input QSB and signatures files
-QSB_FILE=${QSB_LOC}/qsb-${QSB}-${YEAR}.txt
-SIG_MAREK=${QSB_LOC}/qsb-${QSB}-${YEAR}.txt.sig.marmarek
-SIG_SIMON=${QSB_LOC}/qsb-${QSB}-${YEAR}.txt.sig.simon
+QSB_FILE=${QSB_DIR}/qsb-${QSB}-${YEAR}.txt
+SIG_MAREK=${QSB_DIR}/qsb-${QSB}-${YEAR}.txt.sig.marmarek
+SIG_SIMON=${QSB_DIR}/qsb-${QSB}-${YEAR}.txt.sig.simon
 
 # Verify signatures
 printf 'Checking PGP signatures...\n'
@@ -60,7 +63,7 @@ echo "Appended QSB-${QSB} to $QSB_DATA"
 #fi
 
 # Output post file
-POST=${HOME}/repo/qubes/qubesos.github.io/_posts/${POST_DATE}-qsb-${QSB}.md
+POST=${WEB_DIR}/_posts/${POST_DATE}-qsb-${QSB}.md
 
 # Generate the post
 printf -- "---

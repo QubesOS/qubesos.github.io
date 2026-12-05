@@ -497,3 +497,7 @@
 - qsb: "125"
   title: "Incorrect ordering of page-freeing and p2m flush (XSA-535)"
   date: 2026-11-26
+
+- qsb: "126"
+  title: "Insufficient grant unmapping checks for HVM and PVH domains (XSA-543)"
+  date: 2026-12-04

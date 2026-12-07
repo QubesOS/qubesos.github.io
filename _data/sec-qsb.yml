@@ -501,3 +501,11 @@
 - qsb: "126"
   title: "Insufficient grant unmapping checks for HVM and PVH domains (XSA-543)"
   date: 2026-12-04
+
+- qsb: "127"
+  title: "Global clipboard injection"
+  date: 2026-12-05
+
+- qsb: "128"
+  title: "Colored frame bypass on certain windows"
+  date: 2026-12-05

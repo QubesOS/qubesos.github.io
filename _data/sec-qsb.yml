@@ -509,3 +509,7 @@
 - qsb: "128"
   title: "Colored frame bypass on certain windows"
   date: 2026-12-05
+
+- qsb: "129"
+  title: "Use after free in Linux PV backends (XSA-544, XSA-546)"
+  date: 2026-12-11

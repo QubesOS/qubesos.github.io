@@ -2250,3 +2250,25 @@
   date: 2026-12-03
   affected: yes
   qsb: 126-2026
+
+- xsa: 544
+  date: 2026-12-09
+  affected: yes
+  qsb: 129-2026
+
+- xsa: 545
+  date: 2026-12-09
+  affected: no
+
+- xsa: 546
+  date: 2026-12-09
+  affected: yes
+  qsb: 129-2026
+
+- xsa: 547
+  date: 2026-12-09
+  affected: no
+
+- xsa: 548
+  date: 2026-12-09
+  affected: no

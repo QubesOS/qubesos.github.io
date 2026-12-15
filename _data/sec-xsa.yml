@@ -2237,10 +2237,44 @@
   date: 2026-11-10
   affected: tba
 
+- xsa: 533
+  date: 2026-12-15
+  affected: no
+
+- xsa: 534
+  date: 2026-12-15
+  affected: no
+
 - xsa: 535
   date: 2026-11-26
   affected: yes
   qsb: 125-2026
+
+- xsa: 536
+  date: 2026-12-15
+  affected: no
+
+- xsa: 537
+  date: 2026-12-15
+  affected: yes
+  qsb: 130-2026
+
+- xsa: 538
+  date: 2026-12-15
+  affected: yes
+  qsb: 130-2026
+
+- xsa: 539
+  date: 2026-12-15
+  affected: no
+
+- xsa: 540
+  date: 2026-12-15
+  affected: no
+
+- xsa: 541
+  date: 2026-12-15
+  affected: no
 
 - xsa: 542
   date: 2026-12-03

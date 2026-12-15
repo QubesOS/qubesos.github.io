@@ -513,3 +513,7 @@
 - qsb: "129"
   title: "Use after free in Linux PV backends (XSA-544, XSA-546)"
   date: 2026-12-11
+
+- qsb: "130"
+  title: "Xen memory handling issues (XSA-537, XSA-538)"
+  date: 2026-12-15

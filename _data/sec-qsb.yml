@@ -517,3 +517,7 @@
 - qsb: "130"
   title: "Xen memory handling issues (XSA-537, XSA-538)"
   date: 2026-12-15
+
+- qsb: "131"
+  title: "Race between update and replacement of a vCPU's time area (XSA-552)"
+  date: 2026-12-15

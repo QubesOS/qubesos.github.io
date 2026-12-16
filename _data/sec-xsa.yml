@@ -2318,3 +2318,8 @@
 - xsa: 551
   date: 2026-12-11
   affected: no
+
+- xsa: 552
+  date: 2026-12-15
+  affected: yes
+  qsb: 131-2026

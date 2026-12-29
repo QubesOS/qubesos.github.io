@@ -2323,3 +2323,8 @@
   date: 2026-12-15
   affected: yes
   qsb: 131-2026
+
+- xsa: 553
+  date: 2026-12-28
+  affected: yes
+  qsb: 133-2026

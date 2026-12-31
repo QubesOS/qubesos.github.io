@@ -529,3 +529,7 @@
 - qsb: "133"
   title: "PV qube may modify its own page tables using FPU (XSA-553)"
   date: 2026-12-29
+
+- qsb: "134"
+  title: "An unfocused qube may get the keyboard state"
+  date: 2026-12-31
